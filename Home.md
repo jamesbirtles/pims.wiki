@@ -1,1 +1,2 @@
-Welcome to the pims wiki!
+## Learning PIMS
+ - [Getting Started](Getting-Started)
