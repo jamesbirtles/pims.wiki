@@ -12,7 +12,7 @@ PIMS is designed to support many document-oriented databases. The following data
 PIMS interacts with your database through the use of an adapter.
 For example, using the Arango adapter:
 ```ts
-import { ArangoAdapter } from 'pims';
+import { ArangoAdapter } from 'pims-arangodb';
 
 const adapter = new ArangoAdapter({
     host: 'localhost',
